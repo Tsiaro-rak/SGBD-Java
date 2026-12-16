@@ -5,7 +5,7 @@ Un moteur de base de données relationnelle simplifié, implémenté en Java pur
 ## Fonctionnalités
 
 - **Gestion des Domaines (`Domaine`)** :
-  - Support des types de base : `Integer`, `Double`, `Boolean`, `Date` et `Varchar` (avec gestion de la taille maximale).
+  - Support des types de base : `Integer` et `Varchar` (avec gestion de la taille maximale).
   - Gestion des domaines par énumération de valeurs prédéfinies.
 - **Gestion des Attributs (`Attribut`)** :
   - Association d'un nom d'attribut à un ou plusieurs domaines de contrôle.

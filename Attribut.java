@@ -11,6 +11,12 @@ public class Attribut {
         this.nom = nom;
     }
 
+    public Attribut(String nom, Domaine d) {
+        setNom(nom);
+        domaine = new Domaine[1];
+        domaine[0] = d;
+    }
+
     public void setDomaine(Domaine[] domaine) {
         this.domaine = domaine;
     }
