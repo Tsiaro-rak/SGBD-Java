@@ -17,6 +17,7 @@ public class Domaine {
         System.exit(1);
     }
 
+    
     public Domaine(String name, int taille) {
         if (!name.equals("Varchar")) {
             System.out.println(name + " n'est pas accepté avec l'argument taille = " + taille);

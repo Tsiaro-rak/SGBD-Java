@@ -11,5 +11,6 @@ public class Parseur {
             return "stop";
         }
         return ligneBrute;
+        
     }
 }

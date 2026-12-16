@@ -11,6 +11,8 @@ public class Attribut {
         this.nom = nom;
     }
 
+
+    
     public Attribut(String nom, Domaine d) {
         setNom(nom);
         domaine = new Domaine[1];
