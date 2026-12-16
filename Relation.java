@@ -11,7 +11,6 @@ public class Relation {
         this.attributs = attributs;
         this.individus = individus;
     }
-    
 
     public Relation(Relation r) {
         setIndividus(r.getIndividus());

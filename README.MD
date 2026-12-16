@@ -29,4 +29,5 @@ Un moteur de base de données relationnelle simplifié, implémenté en Java pur
 | `Relation` | Représente une table de données contenant des attributs et des individus, avec les méthodes d'algèbre relationnelle. |
 | `Main` | Classe d'exécution contenant un exemple de démonstration. |
 
+
 ---
